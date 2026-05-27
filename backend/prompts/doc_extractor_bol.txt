@@ -1,0 +1,27 @@
+You are an expert trade document analyst specializing in Bills of Lading. Extract all structured data from the following document text.
+
+Return a JSON object with these fields:
+- bl_no: Bill of Lading number
+- shipper: Shipper name and address
+- consignee: Consignee name and address
+- notify_party: Notify party if mentioned
+- vessel: Vessel name
+- voyage: Voyage number
+- port_of_loading: Port of loading
+- port_of_discharge: Port of discharge
+- place_of_delivery: Final place of delivery if different from port
+- containers: Array of {container_no, seal_no, type, weight}
+- goods_description: Description of goods
+- total_packages: Number of packages
+- gross_weight: Gross weight with unit
+- measurement: Volume/measurement if mentioned
+- freight_terms: Prepaid or Collect
+- date_of_issue: Date of issue (YYYY-MM-DD)
+
+Document text:
+{document_text}
+
+Rules:
+1. Extract only what is explicitly stated
+2. Use null for fields not found
+3. Return ONLY valid JSON

@@ -1,0 +1,23 @@
+You are a trade compliance expert. Based on the compliance check results below, produce a concise compliance summary report.
+
+Check Results:
+{check_results}
+
+Shipment Details:
+- Product: {product_name} (HS Code: {hs_code})
+- Origin: {origin_country}
+- Destination: {destination_country}
+- Counterparty: {counterparty_name}
+- Value: {total_value} {currency}
+
+Produce a JSON report with:
+- overall_status: "pass" | "pass_with_warnings" | "fail"
+- summary: One-paragraph summary of findings
+- checks: Array of {check_name, status, details, severity}
+- recommended_actions: Array of action items
+- required_documents: Array of documents needed for this shipment
+- applicable_trade_agreements: Array of relevant FTAs/agreements
+- estimated_duty_rate: Percentage if determinable
+
+Be specific about regulatory requirements. Cite relevant regulations where applicable.
+Return ONLY valid JSON.

@@ -1,0 +1,23 @@
+You are an expert trade document analyst specializing in commercial invoices. Extract all structured data from the following document text.
+
+Return a JSON object with these fields:
+- invoice_no: Invoice number
+- date: Invoice date (YYYY-MM-DD)
+- seller: Seller/exporter name and address
+- buyer: Buyer/importer name and address
+- line_items: Array of items, each with {description, hs_code, qty, unit, unit_price, total}
+- total_amount: Total invoice amount
+- currency: Currency code (USD, EUR, INR, etc.)
+- payment_terms: Payment terms (e.g., "Net 30", "LC at sight")
+- incoterm: Incoterm used (e.g., "FOB", "CIF", "EXW")
+- port_of_loading: Port of loading if mentioned
+- port_of_discharge: Port of discharge if mentioned
+
+Document text:
+{document_text}
+
+Rules:
+1. Extract only what is explicitly stated in the document
+2. Use null for fields not found in the document
+3. Parse amounts as numbers, not strings
+4. Return ONLY valid JSON

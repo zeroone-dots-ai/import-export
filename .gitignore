@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+tradeflow.db
+uploads/
+node_modules/
+.next/

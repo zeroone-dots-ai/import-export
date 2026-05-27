@@ -1,0 +1,29 @@
+# Web framework
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+
+# Database
+sqlalchemy[asyncio]==2.0.36
+asyncpg==0.30.0
+aiosqlite==0.20.0
+alembic==1.14.1
+
+# Configuration
+pydantic==2.10.4
+pydantic-settings==2.7.1
+python-dotenv==1.0.1
+
+# AI / LLM - Core
+langgraph==0.2.65
+langchain-core==0.3.30
+
+# AI / LLM - Provider SDKs (all optional at runtime, lazy-loaded)
+langchain-anthropic==0.3.5
+langchain-openai==0.3.2
+langchain-google-genai==2.0.8
+langchain-ollama==0.2.3
+
+# Utilities
+httpx==0.28.1
+python-jose[cryptography]==3.3.0
